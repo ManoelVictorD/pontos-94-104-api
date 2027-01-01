@@ -151,3 +151,16 @@ footer { padding: 24px 0 44px; color: var(--tinta-suave); border-top: 1px solid 
   .medidor-centro { width: 122px; height: 122px; }
 }
 }
+
+/* Cores forcadas do sistema (ESP-16): estado e foco nunca so por cor. */
+@media (forced-colors: active) {
+  body, .topo, pre { background: Canvas; color: CanvasText; }
+  a { color: LinkText; }
+  button, select, input { background: ButtonFace; color: ButtonText; border: 1px solid ButtonText; }
+  button:focus-visible, select:focus-visible, input:focus-visible, pre:focus-visible {
+    outline: 3px solid Highlight; outline-offset: 2px;
+  }
+  .linhas > div, footer { border-color: CanvasText; }
+  .fundamento { border-left-color: Highlight; }
+  .medidor { border: 2px solid CanvasText; }
+}
