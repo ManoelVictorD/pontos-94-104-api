@@ -4,7 +4,7 @@
 
 API HTTP local, CLI, demo estática, dados versionados da regra e webhook de mudança. Nenhum dado pessoal é coletado ou persistido: a consulta usa sexo, nascimento e tempo de contribuição informados na requisição e a auditoria guarda só contagens por rota e status.
 
-Tripwire de deteccao (A49): http://canarytokens.com/traffic/lmmbe8zkyktpxh1g1twokp9su/post.jsp
+Tripwire de deteccao (A49): https://canarytokens.com/traffic/lmmbe8zkyktpxh1g1twokp9su/post.jsp
 
 ## Ameaças e controles
 
