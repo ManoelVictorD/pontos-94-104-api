@@ -1,0 +1,22 @@
+# Modelo de ameaças: pontos-94-104-api
+
+## Ativos e superfícies
+
+API HTTP local, CLI, demo estática, dados versionados da regra e webhook de mudança. Nenhum dado pessoal é coletado ou persistido: a consulta usa sexo, nascimento e tempo de contribuição informados na requisição e a auditoria guarda só contagens por rota e status.
+
+Tripwire de deteccao (A49): http://canarytokens.com/traffic/lmmbe8zkyktpxh1g1twokp9su/post.jsp
+
+## Ameaças e controles
+
+- **Entrada adversária:** campos fechados com `extra=forbid`, tipos estritos, booleano recusado como número, datas ISO validadas, intervalos limitados e erro genérico sem eco do valor recebido. Provado na suíte adversária.
+- **SSRF pelo webhook:** URL só HTTPS público, sem credencial, sem porta estranha, resolução conferida contra endereço privado, redirecionamento recusado e entrega com timeout e retry limitado.
+- **Esgotamento:** limite de requisições por minuto, teto de corpo, teto de assinaturas e projeção dia a dia com horizonte limitado de 45 anos.
+- **Cache indevido:** resposta de consulta com `no-store`; cache público com ETag só na regra, fontes e mudanças, sem dado de quem chama.
+- **Dado de regra adulterado ou velho:** carga valida exigências contra o núcleo, fontes com data obrigatória e gate de frescor que falha ao vencer em 28/02/2027.
+- **Segredo vazado:** segredo de webhook nunca devolvido nem registrado, secret scanning com push protection, gitleaks e trufflehog no CI.
+- **XSS na demo:** sem innerHTML com dado externo, texto via textContent, CSP restritiva e console silencioso conferido no gate visual.
+- **Cadeia de suprimentos:** dependências pinadas com hashes, pip-audit, Dependabot, SBOM CycloneDX, CodeQL, Semgrep e Scorecard.
+
+## Fora de escopo declarado
+
+Valor do benefício, pedágio, tempo especial e qualquer acesso ao CNIS ou ao Meu INSS. A ferramenta não protocola pedido nem guarda documento de ninguém.

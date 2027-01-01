@@ -1,0 +1,39 @@
+{
+  "atualizado_em": "2026-12-31",
+  "versao_dados": "2026.12.31",
+  "natureza": "exigencias dos arts. 15 e 16 da EC 103/2019 para 2026 e 2027",
+  "fonte_dor": "A exigencia sobe todo 1o de janeiro e a pessoa nao sabe se fechou a regra de 2026, quanto falta na de 2027 nem quando fecha.",
+  "metodologia_resumo": "Pontos igual a idade mais tempo de contribuicao em dias sobre 365,2425, com contribuicao minima de 30 anos (mulheres) e 35 (homens); idade minima progressiva do art. 16 em paralelo; projecao dia a dia com contribuicao continua salvo pedido contrario.",
+  "regra": {
+    "nome": "Regra de pontos e idade minima progressiva",
+    "vigencia_desde": "2027-01-01",
+    "pontos_2026_feminino": 93,
+    "pontos_2026_masculino": 103,
+    "pontos_2027_feminino": 94,
+    "pontos_2027_masculino": 104,
+    "idade_minima_2026_feminino_meses": 714,
+    "idade_minima_2026_masculino_meses": 774,
+    "idade_minima_2027_feminino_meses": 720,
+    "idade_minima_2027_masculino_meses": 780,
+    "contribuicao_minima_anos_feminino": 30,
+    "contribuicao_minima_anos_masculino": 35
+  },
+  "fontes": [
+    {
+      "id": "ec-103-2019-art-15-16",
+      "nome": "Emenda Constitucional 103/2019, arts. 15 e 16",
+      "assunto": "regra de pontos e idade minima progressiva",
+      "fonte": "EC 103, de 12/11/2019; exigencias de 2027 repercutidas em 27 a 30/12/2026",
+      "data_fonte": "2019-11-12",
+      "data_conferencia": "2026-12-31"
+    },
+    {
+      "id": "analise-mercado-2026-12-31",
+      "nome": "Analise diaria de mercado de 31/12/2026, secao 30.3",
+      "assunto": "dor e recorte do produto",
+      "fonte": "Analise do lote de 02/01/2027, item pontos-94-104-api",
+      "data_fonte": "2026-12-31",
+      "data_conferencia": "2026-12-31"
+    }
+  ]
+}

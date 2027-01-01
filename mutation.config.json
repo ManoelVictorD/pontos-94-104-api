@@ -1,0 +1,29 @@
+{
+  "break": 100,
+  "mutantes": [
+    {
+      "nome": "pontos-feminino-menor",
+      "arquivo": "src/pontos_94_104_api/core/pontos.py",
+      "de": "PONTOS_BASE_2019 = {\"feminino\": 86, \"masculino\": 96}",
+      "para": "PONTOS_BASE_2019 = {\"feminino\": 85, \"masculino\": 96}"
+    },
+    {
+      "nome": "pontos-masculino-menor",
+      "arquivo": "src/pontos_94_104_api/core/pontos.py",
+      "de": "PONTOS_BASE_2019 = {\"feminino\": 86, \"masculino\": 96}",
+      "para": "PONTOS_BASE_2019 = {\"feminino\": 86, \"masculino\": 95}"
+    },
+    {
+      "nome": "idade-feminino-menor",
+      "arquivo": "src/pontos_94_104_api/core/pontos.py",
+      "de": "IDADE_BASE_2019_MESES = {\"feminino\": 56 * 12, \"masculino\": 61 * 12}",
+      "para": "IDADE_BASE_2019_MESES = {\"feminino\": 55 * 12, \"masculino\": 61 * 12}"
+    },
+    {
+      "nome": "contribuicao-minima-menor",
+      "arquivo": "src/pontos_94_104_api/core/pontos.py",
+      "de": "CONTRIBUICAO_MINIMA_ANOS = {\"feminino\": 30, \"masculino\": 35}",
+      "para": "CONTRIBUICAO_MINIMA_ANOS = {\"feminino\": 29, \"masculino\": 35}"
+    }
+  ]
+}

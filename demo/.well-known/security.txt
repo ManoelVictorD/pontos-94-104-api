@@ -1,0 +1,4 @@
+Contact: https://github.com/ManoelVictorD/pontos-94-104-api/security/advisories/new
+Expires: 2027-12-21T00:00:00.000Z
+Preferred-Languages: pt, en
+Canonical: https://manoelvictord.github.io/pontos-94-104-api/.well-known/security.txt

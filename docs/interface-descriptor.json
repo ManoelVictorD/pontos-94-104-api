@@ -1,0 +1,23 @@
+{
+  "projeto": "pontos-94-104-api",
+  "tipo_interface": "consulta-previdenciaria-contagem",
+  "arquetipo": "trilho-lateral-de-pontos-com-medidor-circular",
+  "layout": "topo-ameixa-trilho-fixo-esquerda-entrada-e-resultado-com-medidor",
+  "paleta": [
+    "#2a1230",
+    "#3a1a42",
+    "#fdf3e3",
+    "#c93a2e",
+    "#17604a",
+    "#e3cfae"
+  ],
+  "tipografia": "trebuchet-titulo-sans-sistema-texto-mono-numero",
+  "movimento": "medidor-circular-preenche-e-transicao-de-estado-com-movimento-reduzido",
+  "objeto_assinatura": "trilho-93-94-104-e-medidor-circular-de-pontos",
+  "anti_referencias": [
+    "dashboard-generico",
+    "gradiente-roxo-molde-ia",
+    "cartao-branco-flutuante",
+    "ficha-pautada-com-carimbo"
+  ]
+}
